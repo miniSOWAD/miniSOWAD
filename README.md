@@ -58,7 +58,7 @@
 
 ### ⚙ ACTIVE OBJECTIVES
 
-- Strong CS core (DSA, OS, DBMS, Networking)  
+- Strong CS Core (DSA, OS, DBMS, Networking)  
 - Backend & API design (Node/Express + Next)  
 - Database modeling (MySQL / MongoDB)  
 - Better architecture & maintainability  
