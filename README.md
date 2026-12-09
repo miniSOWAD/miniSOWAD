@@ -54,7 +54,7 @@
 - **Alias:** `miniSOWAD`  
 - **Role:** CSE Student — University of Barishal (2023- )
 - **Focus:** Backend • Databases • System Design  
-- **Goal:** Build Real, Reliable Software Systems (not just demos)
+- **Goal:** Build Real, Reliable Software Systems (Not just demos)
 
 ### ⚙ ACTIVE OBJECTIVES
 
