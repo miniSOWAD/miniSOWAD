@@ -92,7 +92,7 @@
 - Backend Development & APIs  
 - Database Systems & Data Modeling  
 - Competitive Programming  
-- Web tools & modern workflows  
+- Web tools & Modern workflows  
 - AI/LLM Systems (Engineering Perspective)
 
 </details>
