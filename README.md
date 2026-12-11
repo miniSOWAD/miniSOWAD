@@ -51,16 +51,16 @@
   <tr>
     <td width="50%" valign="top" align="center">
       <h3>HalalFit</h3>
-      <p>Brief description of the project and the problem it solves.</p>
-      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
+      <p>HalalFit is a smart halal and healthy food assistant that helps users understand whether a food product is suitable for consumption.</p>
+      <p><b>Tech Stack:</b> TypeScript • NextJs • FastAPI</p>
       <a href="https://halalfit.netlify.app/">
         <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
     <td width="50%" valign="top" align="center">
       <h3>Dr Tania Islam</h3>
-      <p>Brief description of the project and the problem it solves.</p>
-      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
+      <p>Personal portfolio website for Associate Professor Dr Tania Islam</p>
+      <p><b>Tech Stack:</b> HTMX • TypeScript 2 • NestJs</p>
       <a href="https://drtaniaislam.netlify.app/">
         <img src="https://img.shields.io/badge/LIVE_DEMO-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
@@ -69,18 +69,18 @@
 
   <tr>
     <td width="50%" valign="top" align="center">
-      <h3>03. PROJECT NAME</h3>
+      <h3>We Eat</h3>
       <p>Brief description of the project and the problem it solves.</p>
-      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
-      <a href="YOUR_LIVE_URL_03">
+      <p><b>Tech Stack:</b> TS • FastAPI • PostmanAPI</p>
+      <a href="https://we-eat-live.netlify.app/">
         <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
     <td width="50%" valign="top" align="center">
-      <h3>04. PROJECT NAME</h3>
-      <p>Brief description of the project and the problem it solves.</p>
-      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
-      <a href="YOUR_LIVE_URL_04">
+      <h3>DOCTORcheap</h3>
+      <p>The system enables knowledge sharing, medicine management, and secure medical data access. DOCTORcheap is also a futuristic healthcare ecosystem.</p>
+      <p><b>Tech Stack:</b> TypeScript• React • MongoDB</p>
+      <a href="https://doctorcheap.netlify.app/">
         <img src="https://img.shields.io/badge/LIVE_DEMO-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
@@ -88,18 +88,18 @@
 
   <tr>
     <td width="50%" valign="top" align="center">
-      <h3>05. PROJECT NAME</h3>
-      <p>Brief description of the project and the problem it solves.</p>
-      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
-      <a href="YOUR_LIVE_URL_05">
+      <h3>ORBIT DEFENDER</h3>
+      <p>ORBIT DEFENDER is an intense 2D sci-fi space defense game built using Flutter and the Flame Game Engine.</p>
+      <p><b>Tech Stack:</b> Dart • CMake • Swift</p>
+      <a href="https://play.google.com/store/apps/details?id=com.bytexstudio.orbitdefender">
         <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
     <td width="50%" valign="top" align="center">
-      <h3>06. PROJECT NAME</h3>
-      <p>Brief description of the project and the problem it solves.</p>
+      <h3>Peripherals Talk</h3>
+      <p>PeripheralsTalk is a full-stack knowledge platform for understanding computer peripherals through structured category guides, versioned articles, comparisons, and community discussion.</p>
       <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
-      <a href="YOUR_LIVE_URL_06">
+      <a href="https://flourishing-kangaroo-877ddd.netlify.app/">
         <img src="https://img.shields.io/badge/LIVE_DEMO-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
