@@ -98,7 +98,7 @@
     <td width="50%" valign="top" align="center">
       <h3>Peripherals Talk</h3>
       <p>PeripheralsTalk is a full-stack knowledge platform for understanding computer peripherals through structured category guides, versioned articles, comparisons, and community discussion.</p>
-      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
+      <p><b>Tech Stack:</b> TS • FastAPI • NextJS</p>
       <a href="https://flourishing-kangaroo-877ddd.netlify.app/">
         <img src="https://img.shields.io/badge/LIVE_DEMO-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
