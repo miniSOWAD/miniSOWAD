@@ -50,18 +50,18 @@
 <table align="center" width="100%">
   <tr>
     <td width="50%" valign="top" align="center">
-      <h3>01. PROJECT NAME</h3>
+      <h3>HalalFit</h3>
       <p>Brief description of the project and the problem it solves.</p>
       <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
-      <a href="YOUR_LIVE_URL_01">
+      <a href="https://halalfit.netlify.app/">
         <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
     <td width="50%" valign="top" align="center">
-      <h3>02. PROJECT NAME</h3>
+      <h3>Dr Tania Islam</h3>
       <p>Brief description of the project and the problem it solves.</p>
       <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
-      <a href="YOUR_LIVE_URL_02">
+      <a href="https://drtaniaislam.netlify.app/">
         <img src="https://img.shields.io/badge/LIVE_DEMO-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
