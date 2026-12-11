@@ -40,6 +40,96 @@
 
 ---
 
+<!-- ===================== FEATURED WORK ===================== -->
+<h1 align="center">🚀 Featured Work</h1>
+
+<p align="center">
+  <i>A collection of projects I've designed, developed, and deployed.</i>
+</p>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>01. PROJECT NAME</h3>
+      <p>Brief description of the project and the problem it solves.</p>
+      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
+      <a href="YOUR_LIVE_URL_01">
+        <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
+      </a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>02. PROJECT NAME</h3>
+      <p>Brief description of the project and the problem it solves.</p>
+      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
+      <a href="YOUR_LIVE_URL_02">
+        <img src="https://img.shields.io/badge/LIVE_DEMO-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>03. PROJECT NAME</h3>
+      <p>Brief description of the project and the problem it solves.</p>
+      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
+      <a href="YOUR_LIVE_URL_03">
+        <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
+      </a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>04. PROJECT NAME</h3>
+      <p>Brief description of the project and the problem it solves.</p>
+      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
+      <a href="YOUR_LIVE_URL_04">
+        <img src="https://img.shields.io/badge/LIVE_DEMO-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>05. PROJECT NAME</h3>
+      <p>Brief description of the project and the problem it solves.</p>
+      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
+      <a href="YOUR_LIVE_URL_05">
+        <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
+      </a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>06. PROJECT NAME</h3>
+      <p>Brief description of the project and the problem it solves.</p>
+      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
+      <a href="YOUR_LIVE_URL_06">
+        <img src="https://img.shields.io/badge/LIVE_DEMO-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>07. PROJECT NAME</h3>
+      <p>Brief description of the project and the problem it solves.</p>
+      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
+      <a href="YOUR_LIVE_URL_07">
+        <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
+      </a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>08. PROJECT NAME</h3>
+      <p>Brief description of the project and the problem it solves.</p>
+      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
+      <a href="YOUR_LIVE_URL_08">
+        <img src="https://img.shields.io/badge/LIVE_DEMO-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <i>More projects and experiments coming soon...</i>
+</p>
+
+---
 <!-- =====================PROFILE MODULE CARD===================== -->
 
 <details>
