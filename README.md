@@ -109,10 +109,10 @@
 
   <tr>
     <td width="50%" valign="top" align="center">
-      <h3>Peripherals Talk</h3>
-      <p>PeripheralsTalk is a full-stack knowledge platform for understanding computer peripherals through structured category guides, versioned articles, comparisons, and community discussion.</p>
+      <h3>PageCraft</h3>
+      <p>Pagecraft turns mixed files into one editable, page-based PDF workspace. Upload images, TXT, DOCX, PPTX, and existing PDFs; inspect page previews; insert new pages; rearrange pages individually or in groups; then export the finished PDF.</p>
       <p><b>Tech Stack:</b> TS • FastAPI • NextJS</p>
-      <a href="https://flourishing-kangaroo-877ddd.netlify.app/">
+      <a href="https://pagecraftorg.netlify.app">
         <img src="https://img.shields.io/badge/LIVE_DEMO-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
