@@ -107,18 +107,18 @@
 
   <tr>
     <td width="50%" valign="top" align="center">
-      <h3>07. PROJECT NAME</h3>
-      <p>Brief description of the project and the problem it solves.</p>
-      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
-      <a href="YOUR_LIVE_URL_07">
+      <h3>ARSLY Landing Page</h3>
+      <p>ARSLY is a premium animated portfolio and creative studio landing page designed with a dark cinematic interface, bold typography, smooth GSAP motion, and immersive visual storytelling.</p>
+      <p><b>Tech Stack:</b> JS • PostmanAPI • React</p>
+      <a href="https://arsly001.netlify.app/">
         <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
     <td width="50%" valign="top" align="center">
-      <h3>08. PROJECT NAME</h3>
-      <p>Brief description of the project and the problem it solves.</p>
-      <p><b>Tech Stack:</b> Technology 1 • Technology 2 • Technology 3</p>
-      <a href="YOUR_LIVE_URL_08">
+      <h3>ProcessLab</h3>
+      <p>A responsive, self-contained interactive learning website written in TypeScript, React 19 and Next.js 15 (App Router). No API keys, database or backend service are required. The original lecture slide images are bundled</p>
+      <p><b>Tech Stack:</b> TS • PostmanAPI • React</p>
+      <a href="https://process-lab-scheduling.vercel.app/">
         <img src="https://img.shields.io/badge/LIVE_DEMO-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
