@@ -77,7 +77,7 @@
       </a>
     </td>
   
-    <td width="50%" valign="top" align="center">
+  <td width="50%" valign="top" align="center">
       <h3>We Eat</h3>
       <p>Brief description of the project and the problem it solves.</p>
       <p><b>Tech Stack:</b> TS • FastAPI • PostmanAPI</p>
@@ -97,7 +97,7 @@
       </a>
     </td>
   
-    <td width="50%" valign="top" align="center">
+  <td width="50%" valign="top" align="center">
       <h3>ORBIT DEFENDER</h3>
       <p>ORBIT DEFENDER is an intense 2D sci-fi space defense game built using Flutter and the Flame Game Engine.</p>
       <p><b>Tech Stack:</b> Dart • CMake • Swift</p>
@@ -117,7 +117,7 @@
       </a>
     </td>
   
-    <td width="50%" valign="top" align="center">
+  <td width="50%" valign="top" align="center">
       <h3>ARSLY Landing Page</h3>
       <p>ARSLY is a premium animated portfolio and creative studio landing page designed with a dark cinematic interface, bold typography, smooth GSAP motion, and immersive visual storytelling.</p>
       <p><b>Tech Stack:</b> JS • PostmanAPI • React</p>
