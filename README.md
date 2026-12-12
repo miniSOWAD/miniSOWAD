@@ -79,7 +79,7 @@
   
   <td width="50%" valign="top" align="center">
       <h3>We Eat</h3>
-      <p>Brief description of the project and the problem it solves.</p>
+      <p>We Eat is a mobile-first food-sharing marketplace that helps households, individuals, restaurants and community groups move usable surplus food to people nearby before it becomes waste.</p>
       <p><b>Tech Stack:</b> TS • FastAPI • PostmanAPI</p>
       <a href="https://we-eat-live.netlify.app/">
         <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
