@@ -50,6 +50,14 @@
 <table align="center" width="100%">
   <tr>
     <td width="50%" valign="top" align="center">
+      <h3>ExamFlow</h3>
+      <p>A deployable starter platform built with Next.js + TypeScript and FastAPI. It now supports Cloudinary-backed profile photos for all signed-in account roles, a strict 300 KiB image limit, and Neon PostgreSQL deployment with a small connection pool.</p>
+      <p><b>Tech Stack:</b> TypeScript • NextJs • FastAPI</p>
+      <a href="https://exam-flow007.netlify.app/">
+        <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
+      </a>
+    </td>
+    <td width="50%" valign="top" align="center">
       <h3>HalalFit</h3>
       <p>HalalFit is a smart halal and healthy food assistant that helps users understand whether a food product is suitable for consumption.</p>
       <p><b>Tech Stack:</b> TypeScript • NextJs • FastAPI</p>
@@ -57,6 +65,9 @@
         <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
+    </tr>
+
+  <tr>
     <td width="50%" valign="top" align="center">
       <h3>Dr Tania Islam</h3>
       <p>Personal portfolio website for Associate Professor Dr Tania Islam</p>
@@ -65,9 +76,7 @@
         <img src="https://img.shields.io/badge/LIVE_DEMO-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
-  </tr>
-
-  <tr>
+  
     <td width="50%" valign="top" align="center">
       <h3>We Eat</h3>
       <p>Brief description of the project and the problem it solves.</p>
@@ -76,6 +85,9 @@
         <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
+    </tr>
+
+  <tr>
     <td width="50%" valign="top" align="center">
       <h3>DOCTORcheap</h3>
       <p>The system enables knowledge sharing, medicine management, and secure medical data access. DOCTORcheap is also a futuristic healthcare ecosystem.</p>
@@ -84,9 +96,7 @@
         <img src="https://img.shields.io/badge/LIVE_DEMO-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
-  </tr>
-
-  <tr>
+  
     <td width="50%" valign="top" align="center">
       <h3>ORBIT DEFENDER</h3>
       <p>ORBIT DEFENDER is an intense 2D sci-fi space defense game built using Flutter and the Flame Game Engine.</p>
@@ -95,6 +105,9 @@
         <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
+    </tr>
+
+  <tr>
     <td width="50%" valign="top" align="center">
       <h3>Peripherals Talk</h3>
       <p>PeripheralsTalk is a full-stack knowledge platform for understanding computer peripherals through structured category guides, versioned articles, comparisons, and community discussion.</p>
@@ -103,9 +116,7 @@
         <img src="https://img.shields.io/badge/LIVE_DEMO-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
-  </tr>
-
-  <tr>
+  
     <td width="50%" valign="top" align="center">
       <h3>ARSLY Landing Page</h3>
       <p>ARSLY is a premium animated portfolio and creative studio landing page designed with a dark cinematic interface, bold typography, smooth GSAP motion, and immersive visual storytelling.</p>
@@ -113,15 +124,7 @@
       <a href="https://arsly001.netlify.app/">
         <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3>ProcessLab</h3>
-      <p>A responsive, self-contained interactive learning website written in TypeScript, React 19 and Next.js 15 (App Router). No API keys, database or backend service are required. The original lecture slide images are bundled</p>
-      <p><b>Tech Stack:</b> TS • PostmanAPI • React</p>
-      <a href="https://process-lab-scheduling.vercel.app/">
-        <img src="https://img.shields.io/badge/LIVE_DEMO-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
-      </a>
-    </td>
+    </td>  
   </tr>
 </table>
 
