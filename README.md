@@ -44,7 +44,7 @@
 <h1 align="center">🚀 Featured Work</h1>
 
 <p align="center">
-  <i>A collection of projects I've designed, developed, and deployed.</i>
+  <i>A collection of projects I've designed, developed and deployed.</i>
 </p>
 
 <table align="center" width="100%">
