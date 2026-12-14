@@ -41,7 +41,7 @@
 ---
 
 <!-- ===================== FEATURED WORK ===================== -->
-<h1 align="center">🚀 Featured Work</h1>
+<h1 align="center">🚀 Featured Works</h1>
 
 <p align="center">
   <i>A collection of projects I've designed, developed and deployed.</i>
